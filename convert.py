@@ -36,12 +36,7 @@ if 'alerts' in data:
                         "type": "Point",
                         "coordinates": [alert['location']['x'], alert['location']['y']]
                     },
-                    "properties": {
-                        "type": alert['type'],
-                        "street": alert.get('street', None),
-                        "reliability": alert['reliability'],
-                        "report_description": alert.get('reportDescription', None)
-                    }
+                    "properties": alert
             }
 
             points.append(point_feature)
